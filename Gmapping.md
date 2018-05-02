@@ -2,7 +2,7 @@
 来源：mastering_ROS
 位置：projects/masterROS_ws
 * $ roslaunch diff_wheeled_robot_gazebo diff_wheeled_gazebo_full.launch
-* $ roslaunch diff_wheeled_robot_gazebo diff_wheeled_gazebo_full.launch
+* $ roslaunch diff_wheeled_robot_control keyboard_teleop.launch
 * $ roslaunch diff_wheeled_robot_gazebo gmapping.launch
 * $ rosrun rviz rviz
 
