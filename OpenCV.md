@@ -5,4 +5,5 @@ https://blog.csdn.net/cocoaqin/article/details/78163171
 
 # python调用opencv需要：
 $pip install py-opencv
+
 $pip install opencv-python
