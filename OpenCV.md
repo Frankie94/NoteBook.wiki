@@ -15,5 +15,7 @@ g++ first.cpp -o first `pkg-config --libs --cflags opencv` -ldl
 或在CMAKE中加入：
 
 find_package( OpenCV REQUIRED )
+
 add_executable(markerDetect detector.cpp)
+
 target_link_libraries(markerDetect ${OpenCV_LIBS} )
