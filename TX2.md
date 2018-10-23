@@ -3,6 +3,12 @@
 
 https://raw.githubusercontent.com/AastaNV/JEP/master/script/install_opencv3.4.0.sh
 
+add -D BUILD_TIFF=ON in the CMAKE part
+
+command line looks like this:
+
+./install....sh /home/apps
+
 2.follow these steps after intallation
 
 https://www.jianshu.com/p/2408230ddbd7
