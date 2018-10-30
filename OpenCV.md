@@ -3,6 +3,8 @@ https://blog.csdn.net/cocoaqin/article/details/78163171
 
 还解决了.so的问题
 
+注意CMAKE应使用：cmake -D CMAKE_BUILD_TYPE=Release -D BUILD_TIFF=ON -D CMAKE_INSTALL_PREFIX=/usr/local ..
+
 # python调用opencv需要：
 $pip install py-opencv
 
