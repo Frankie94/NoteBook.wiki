@@ -8,9 +8,8 @@
 3.CMakeLists中添加`add_executable (helloDemo demo.cxx demo.o)`
 ## 加target_link_libraries
 [自己建一个EXTRA_LIBS库](https://blog.csdn.net/hugewaves/article/details/10815929)
-
-``cmake_minimum_required(VERSION 3.9)
-
+"`
+cmake_minimum_required(VERSION 3.9)
 project(serial)
 
 set(CMAKE_CXX_STANDARD 11)
@@ -29,4 +28,5 @@ add_executable(serial5 main.cpp include/res.o)
 target_link_libraries(serial5
         ${EXTRA_LIBS}
         ${catkin_LIBRARIES}
-)``
+)
+"`
