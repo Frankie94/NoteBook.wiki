@@ -9,6 +9,7 @@
 ## 加target_link_libraries
 [自己建一个EXTRA_LIBS库](https://blog.csdn.net/hugewaves/article/details/10815929)
 ```
+eg.CMakeLists.txt
 cmake_minimum_required(VERSION 3.9)
 project(serial)
 
